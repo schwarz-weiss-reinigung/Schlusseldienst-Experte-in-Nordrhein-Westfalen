@@ -2,7 +2,7 @@ User-agent: *
 Allow: /
 
 # Sitemap Location
-Sitemap: https://schluesseldienst-loewe.pages.dev/sitemap.xml
+Sitemap: https://schluesseldienst-loewe-7b6e2c9820a4.herokuapp.com/sitemap.xml
 
 # Google Bot
 User-agent: Googlebot
