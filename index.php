@@ -6,6 +6,7 @@ header('Content-Type: text/html; charset=UTF-8');
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="google-site-verification" content="3mzUiSIoLmrq_m8ZCPRRbJlnHo78RZncHEqYA3HMC7g" />
     <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
     <meta name="googlebot" content="index, follow">
     <meta name="bingbot" content="index, follow">
@@ -25,7 +26,7 @@ header('Content-Type: text/html; charset=UTF-8');
     <meta property="twitter:description" content="84% der Aussperrungen passieren nachts oder am Wochenende. Erfahren Sie, wie Sie schnell und kostengünstig Hilfe bei Türnotöffnungen in NRW erhalten.">
     
     <!-- Canonical URL -->
-    <link rel="canonical" href="<?php echo htmlspecialchars($_SERVER['REQUEST_URI']); ?>">
+    <link rel="canonical" href="https://schluesseldienst-loewe-7b6e2c9820a4.herokuapp.com/">
     
     <!-- Schema.org JSON-LD -->
     <script type="application/ld+json">
@@ -47,7 +48,7 @@ header('Content-Type: text/html; charset=UTF-8');
         "dateModified": "<?php echo date('Y-m-d'); ?>",
         "mainEntityOfPage": {
             "@type": "WebPage",
-            "@id": "<?php echo htmlspecialchars($_SERVER['REQUEST_URI']); ?>"
+            "@id": "https://schluesseldienst-loewe-7b6e2c9820a4.herokuapp.com/"
         }
     }
     </script>
